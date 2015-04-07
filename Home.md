@@ -1,0 +1,3 @@
+Welcome to the LING-UIUC wiki!
+
+http://streamhacker.com/2010/05/10/text-classification-sentiment-analysis-naive-bayes-classifier/
